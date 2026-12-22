@@ -12,13 +12,13 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/topon-packages/TPNiOS_SPM.git", from: "6.5.60"),
-        .package(url: "https://github.com/Vungle/VungleAdsSDK-SwiftPackageManager.git", exact: "7.8.0")
+        .package(url: "https://github.com/Vungle/VungleAdsSDK-SwiftPackageManager.git", exact: "7.8.1")
     ],
     targets: [
         .binaryTarget(
             name: "AnyThinkVungleAdapter",
             url: "https://topon-sdk-release.oss-accelerate.aliyuncs.com/TPN_Release/iosnetwork_2/AnyThinkVungleAdapter/70801.2.0/AnyThinkVungleAdapter-70801.2.0.zip",
-            checksum: "f38d47c21de23d53e115ada3b270bade712cd210f5c8dde21ca6f2e7e9ca9c4c"
+            checksum: "f15424ed60a24d7543beed2723fa9459d27a68bc616c71201ca41dc9198946b1"
         ),
         .target(
             name: "TPNMediationVungleAdapterTarget",
