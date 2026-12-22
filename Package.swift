@@ -18,7 +18,7 @@ let package = Package(
         .binaryTarget(
             name: "AnyThinkVungleAdapter",
             url: "https://topon-sdk-release.oss-accelerate.aliyuncs.com/TPN_Release/iosnetwork_2/AnyThinkVungleAdapter/70801.2.0/AnyThinkVungleAdapter-70801.2.0.zip",
-            checksum: "c3dd5ad5bd0af038e02856ddb91f4e2be2065a4a0e11152fcaf457d0f583e0de"
+            checksum: "f38d47c21de23d53e115ada3b270bade712cd210f5c8dde21ca6f2e7e9ca9c4c"
         ),
         .target(
             name: "TPNMediationVungleAdapterTarget",
